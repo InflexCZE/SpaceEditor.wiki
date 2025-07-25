@@ -1,0 +1,20 @@
+> Blueprint Generator is experimental feature and will improved based on users' feedback
+
+1) Get model. Wide range of formats is used. Can be either high polly model, or printable for example
+https://www.printables.com/@RowanCornelli_321991/collections/945135
+https://sketchfab.com/search?q=space+ship
+
+2) Download Space Editor (use this pre-release, it's 7zip! NOT ZIP. It's smaller, only archive format I could fit there :)
+[SpaceEditor.7z.zip](https://github.com/user-attachments/files/21438136/SpaceEditor.7z.zip)
+
+3) Load model, see if it render good
+4) Generate Blueprint, see if it generates good
+5) Set name and Export to Game
+
+6) (Re)Load any World in Game, so the Game accepts new Blueprint.
+7) Shift + G to open Blueprint screen. Look for name from step #5
+
+8) This is only the beginning.
+Now all the coloring, detailing and mainly adding functional Blocks starts!
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/21b23124-2b2a-4e6a-91c6-8b4b1f3468b4" />
+
