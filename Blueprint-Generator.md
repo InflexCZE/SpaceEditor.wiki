@@ -20,4 +20,5 @@ https://sketchfab.com/search?q=space+ship
 8) This is only the beginning.
 Now all the coloring, detailing and mainly adding functional Blocks starts!
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/21b23124-2b2a-4e6a-91c6-8b4b1f3468b4" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4effedcf-e578-4b94-878d-d320a78090da" />
 
