@@ -1,11 +1,12 @@
 > Blueprint Generator is experimental feature and will improved based on users' feedback
 
-1) Get model. Wide range of formats is used. Can be either high polly model, or printable for example
+1) Get model. Wide range of formats is supported. <br/>
+Can be either high polly model, or printable for example
 https://www.printables.com/@RowanCornelli_321991/collections/945135 <br />
 https://sketchfab.com/search?q=space+ship
 
-2) Download Space Editor (use this pre-release, it's 7zip! NOT ZIP. It's smaller, only archive format I could fit there :) <br />
-[SpaceEditor.7z.zip](https://github.com/user-attachments/files/21438136/SpaceEditor.7z.zip)
+2) Install Space Editor <br/>
+https://github.com/InflexCZE/SpaceEditor/blob/master/README.md#installation
 
 3) Load model, see if it renders good
 ![](https://github.com/user-attachments/assets/a4676a96-1da9-43de-abc1-8af11f128ff4)
