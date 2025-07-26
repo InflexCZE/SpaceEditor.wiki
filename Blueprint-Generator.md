@@ -8,14 +8,15 @@ https://sketchfab.com/search?q=space+ship
 [SpaceEditor.7z.zip](https://github.com/user-attachments/files/21438136/SpaceEditor.7z.zip)
 
 3) Load model, see if it renders good
-<img width="933" height="463" alt="image" src="https://github.com/user-attachments/assets/54c82528-14b5-43c0-b6c8-08c9597e2d5c" />
-
+![](https://github.com/user-attachments/assets/a4676a96-1da9-43de-abc1-8af11f128ff4)
 
 4) Generate Blueprint, see if it generates good
+![](https://github.com/user-attachments/assets/97738e2c-c34b-47a8-9742-bcdb08d2d119)
+
 5) Set name and Export to Game
 
 6) (Re)Load any World in Game, so the Game accepts new Blueprint.
-7) Shift + G to open Blueprint screen. Look for name from step #5
+7) Shift + G to open Blueprint screen. Look for name from step #5 and paste it
 
 8) This is only the beginning.
 Now all fun with the coloring, detailing and mainly adding functional Blocks starts!
