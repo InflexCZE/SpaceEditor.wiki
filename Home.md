@@ -1,5 +1,5 @@
 # Space Editor
-<img align="right" width="160px" height="160px" src="[Resources/SpaceEditor.png](https://raw.githubusercontent.com/InflexCZE/SpaceEditor/master/Resources/SpaceEditor.png)">
+<img align="right" width="160px" height="160px" src="https://raw.githubusercontent.com/InflexCZE/SpaceEditor/master/Resources/SpaceEditor.png">
 
 *When you need to mess with SE2 files in style*
 
