@@ -24,8 +24,8 @@ Now all the coloring, detailing and mainly adding functional Blocks starts!
 
 <br>
 Credits: <br>
-https://www.printables.com/model/280495-bc-304-mk2-stargate <br>
-https://www.printables.com/model/57400-oneill-class-ship-from-stargate <br>
-https://www.printables.com/model/66477-aurora-class-battleship-from-stargate <br>
-https://sketchfab.com/3d-models/scifi-ship-daedalus-b36e7ea4178145309c32825da6cf569f <br>
+https://www.printables.com/model/280495-bc-304-mk2-stargate 
+https://www.printables.com/model/57400-oneill-class-ship-from-stargate 
+https://www.printables.com/model/66477-aurora-class-battleship-from-stargate 
+https://sketchfab.com/3d-models/scifi-ship-daedalus-b36e7ea4178145309c32825da6cf569f 
 
